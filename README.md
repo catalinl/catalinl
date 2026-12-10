@@ -1,6 +1,6 @@
 # Hi, I'm Catalin 👋
 
-I'm a **Front-End Developer** focused on building meaningful, high-performing user experiences rather than just interfaces.
+I'm a Software Engineer with a strong frontend focus. I enjoy building end-user experiences - not just interfaces.
 
 I've been working in web development for ~17 years, with the last decade focused primarily on **React, TypeScript and modern front-end architecture**.
 
@@ -104,8 +104,8 @@ I strongly believe that good software doesn't need to be complicated.
 
 I prefer:
 
-* simple architecture over clever architecture
-* readable code over abstractions for the sake of abstractions
+* simple architecture / simple solutions
+* readable code over abstractions
 * solving the actual problem over following patterns blindly
 * boring solutions that work over impressive solutions that don't
 
@@ -132,10 +132,9 @@ When I'm not working, I like building and exploring things in the real world.
 
 Some of the things I enjoy:
 
-* 🚴 Cycling & e-bikes
+* 🚴 Cycling
 * 🏃 Running
 * 🚐 Caravan travel & road trips
-* ⛵ Sailing and boats
 * 🌲 Nature & outdoor activities
 * 🔧 DIY projects and mechanical stuff
 * 🌍 Exploring places where technology and a good quality of life can coexist
@@ -154,10 +153,8 @@ I enjoy understanding **how things work**, whether that's a React application, a
 
 > **Use AI to amplify engineering judgment, not replace it.**
 
-> **Ship, learn, improve.**
-
 ---
 
 ### Currently interested in
 
-`React` · `TypeScript` · `AI Agents` · `Agentic Development` · `Developer Productivity` · `UI/UX` · `Performance` · `Software Architecture`
+`React` · `TypeScript` · `AI Agents` · `Agentic Development` · `Developer Productivity` · `UI/UX` · `Performance` · `Software Architecture` · `Forward Deployment Engineering` 
